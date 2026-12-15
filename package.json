@@ -96,7 +96,7 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@react-email/render": "2.3.1",
+    "@react-email/render": "2.3.2",
     "@types/node": "^24.19.4",
     "@types/react": "19.3.3",
     "hono": "5.0.1",
@@ -104,7 +104,7 @@
     "publint": "0.3.25",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tsdown": "0.23.8",
+    "tsdown": "0.23.10",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
