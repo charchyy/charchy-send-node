@@ -477,7 +477,7 @@ export interface components {
                 /** Format: date-time */
                 term_ends_at: string;
             };
-            /** @description Pay-as-you-go credits, or null with none. */
+            /** @description Extra emails bought on top of a plan, or null with none. */
             credits: null | {
                 emails: number;
                 /**
@@ -529,7 +529,7 @@ export interface components {
             size: number;
         };
         /** @enum {string} */
-        ErrorCode: "invalid_json" | "invalid_idempotency_key" | "validation_error" | "missing_api_key" | "invalid_api_key" | "restricted_api_key" | "domain_not_verified" | "sender_not_allowed" | "not_approved" | "sending_paused" | "plan_required" | "not_found" | "idempotency_conflict" | "idempotency_in_flight" | "payload_too_large" | "invalid_attachment" | "too_many_recipients" | "schedule_out_of_range" | "insufficient_balance" | "rate_limit_exceeded" | "daily_limit_reached" | "internal_error" | "sending_unavailable";
+        ErrorCode: "invalid_json" | "invalid_idempotency_key" | "validation_error" | "missing_api_key" | "invalid_api_key" | "restricted_api_key" | "domain_not_verified" | "sender_not_allowed" | "not_approved" | "sending_paused" | "plan_required" | "not_found" | "idempotency_conflict" | "idempotency_in_flight" | "payload_too_large" | "invalid_attachment" | "too_many_recipients" | "invalid_recipient_domain" | "schedule_out_of_range" | "insufficient_balance" | "rate_limit_exceeded" | "daily_limit_reached" | "internal_error" | "sending_unavailable";
         Error: {
             error: {
                 code: components["schemas"]["ErrorCode"];
@@ -847,7 +847,7 @@ export interface components {
                 "application/json": components["schemas"]["Error"];
             };
         };
-        /** @description `invalid_attachment`, `too_many_recipients` or `schedule_out_of_range`. */
+        /** @description `invalid_attachment`, `too_many_recipients`, `invalid_recipient_domain` or `schedule_out_of_range`. */
         Unprocessable: {
             headers: {
                 [name: string]: unknown;
